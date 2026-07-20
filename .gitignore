@@ -1,0 +1,27 @@
+# ==== Java / Maven 构建产物 ====
+target/
+*.jar
+*.class
+
+# ==== Python ====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ==== Claude Code 本地设置（机器相关，勿提交）====
+.claude/
+
+# ==== 日志/临时 ====
+*.log
+*.output
+*.tmp
+.DS_Store
+
+# ==== 本地凭据（本项目不应有；凭据一律走 Secret Manager）====
+*credentials*.json
+*service-account*.json
+
+# Maven shade 副产物
+dependency-reduced-pom.xml
